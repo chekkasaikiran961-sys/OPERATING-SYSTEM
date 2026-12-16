@@ -2,9 +2,19 @@
 
 Definition of Operating System:-
 
-An Operating System (OS) is system software that acts as an interface between the user and computer hardware. It manages computer resources and helps users run different programs and applications. os is a system software that manages computer hardware and software resources and provides an innterface between the user and the computer
+An Operating System (OS) is system software that acts as an interface between the user and computer hardware. It manages computer resources and helps users run different programs and applications. os is a system software that manages computer hardware and software resources and provides an innterface between the user and the computer.
+"it is a interface between users and computer hardware"
 
 Examples: Windows, Linux, Unix, Android, macOS and iOS.
+
+COMPUTER HARDWARE :- Cumputer hardware refers to physical parts of a computer that we can see and touch.
+
+TYPES OF COMPUTER HARDWARE
+1)Input devices
+2)output devices
+3)processing devices
+4)storage devices
+5)memory device
 
  Types of Operating Systems
  
